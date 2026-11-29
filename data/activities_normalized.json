@@ -14025,5 +14025,31 @@
     "start_date_local": "2026-11-28T12:46:38Z",
     "type": "Walk",
     "year": 2026
+  },
+  {
+    "date": "2026-11-29",
+    "distance": 9583.3,
+    "elevation_gain": 0.0,
+    "id": "21170653420",
+    "moving_time": 3450.0,
+    "name": "ale nuda",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-11-29T20:55:15Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-11-29",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21170668396",
+    "moving_time": 5400.0,
+    "name": "stal",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-11-29T20:25:19Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
