@@ -9755,6 +9755,33 @@
       "type": "WeightTraining",
       "url": "https://www.strava.com/activities/21224102096",
       "year": 2026
+    },
+    {
+      "date": "2026-12-07",
+      "hour": 19,
+      "name": "crossfit intro",
+      "subtype": "Workout",
+      "type": "Workout",
+      "url": "https://www.strava.com/activities/21270241493",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-08",
+      "hour": 8,
+      "name": "Poranny trening si\u0142owy",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21269785083",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-08",
+      "hour": 14,
+      "name": "Popo\u0142udniowe bieganie",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21274265972",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -18639,6 +18666,15 @@
           "distance": 10306.7,
           "elevation_gain": 54.0,
           "moving_time": 3760.0
+        },
+        "2026-12-08": {
+          "activity_ids": [
+            "21274265972"
+          ],
+          "count": 1,
+          "distance": 12339.8,
+          "elevation_gain": 76.0,
+          "moving_time": 4366.0
         }
       },
       "VirtualRide": {
@@ -18861,6 +18897,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 5017.0
+        },
+        "2026-12-08": {
+          "activity_ids": [
+            "21269785083"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 3979.0
         }
       },
       "Workout": {
@@ -18971,11 +19016,20 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 3757.0
+        },
+        "2026-12-07": {
+          "activity_ids": [
+            "21270241493"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 3600.0
         }
       }
     }
   },
-  "generated_at": "2026-12-08T03:59:13.532974+00:00",
+  "generated_at": "2026-12-09T01:09:27.584090+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/7942940",
   "repo": "cubuz/strava",
