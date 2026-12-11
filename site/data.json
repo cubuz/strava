@@ -9782,6 +9782,24 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21274265972",
       "year": 2026
+    },
+    {
+      "date": "2026-12-10",
+      "hour": 9,
+      "name": "Poranny trening",
+      "subtype": "Workout",
+      "type": "Workout",
+      "url": "https://www.strava.com/activities/21294502620",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-10",
+      "hour": 15,
+      "name": "Popo\u0142udniowy spacer",
+      "subtype": "Walk",
+      "type": "Walk",
+      "url": "https://www.strava.com/activities/21297943522",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -18823,6 +18841,15 @@
           "distance": 10083.0,
           "elevation_gain": 86.0,
           "moving_time": 7417.0
+        },
+        "2026-12-10": {
+          "activity_ids": [
+            "21297943522"
+          ],
+          "count": 1,
+          "distance": 945.0,
+          "elevation_gain": 8.0,
+          "moving_time": 1056.0
         }
       },
       "WeightTraining": {
@@ -19025,11 +19052,20 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 3600.0
+        },
+        "2026-12-10": {
+          "activity_ids": [
+            "21294502620"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 183.0
         }
       }
     }
   },
-  "generated_at": "2026-12-10T05:28:32.682760+00:00",
+  "generated_at": "2026-12-11T07:27:03.077972+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/7942940",
   "repo": "cubuz/strava",
