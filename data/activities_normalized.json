@@ -14207,5 +14207,31 @@
     "start_date_local": "2026-12-11T18:50:02Z",
     "type": "Volleyball",
     "year": 2026
+  },
+  {
+    "date": "2026-12-12",
+    "distance": 10898.3,
+    "elevation_gain": 98.0,
+    "id": "21317140264",
+    "moving_time": 3894.0,
+    "name": "towarzysko",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-12T09:50:21Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-12",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21323056943",
+    "moving_time": 159.0,
+    "name": "Wieczorny trening",
+    "raw_activity_type": "Workout",
+    "raw_type": "Workout",
+    "start_date_local": "2026-12-12T18:59:42Z",
+    "type": "Workout",
+    "year": 2026
   }
 ]
