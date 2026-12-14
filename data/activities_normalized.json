@@ -14233,5 +14233,18 @@
     "start_date_local": "2026-12-12T18:59:42Z",
     "type": "Workout",
     "year": 2026
+  },
+  {
+    "date": "2026-12-13",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21335704322",
+    "moving_time": 4649.0,
+    "name": "Wieczorny trening si\u0142owy",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-13T19:12:17Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
