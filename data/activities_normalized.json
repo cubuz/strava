@@ -14246,5 +14246,31 @@
     "start_date_local": "2026-12-13T19:12:17Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-14",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21346026281",
+    "moving_time": 3715.0,
+    "name": "crossfit \ud83d\udcaa",
+    "raw_activity_type": "Workout",
+    "raw_type": "Workout",
+    "start_date_local": "2026-12-14T19:37:42Z",
+    "type": "Workout",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-15",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21350845969",
+    "moving_time": 2472.0,
+    "name": "Poranny trening si\u0142owy",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-15T08:25:13Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
