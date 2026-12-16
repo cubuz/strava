@@ -14272,5 +14272,18 @@
     "start_date_local": "2026-12-15T08:25:13Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-16",
+    "distance": 8941.6,
+    "elevation_gain": 59.0,
+    "id": "21370741744",
+    "moving_time": 3041.0,
+    "name": "kolkokara",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-16T21:12:36Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
