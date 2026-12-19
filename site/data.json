@@ -9890,6 +9890,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21370741744",
       "year": 2026
+    },
+    {
+      "date": "2026-12-19",
+      "hour": 16,
+      "name": "straszne gowno dop\u00f3ki tego nie ogarne",
+      "subtype": "NordicSki",
+      "type": "NordicSki",
+      "url": "https://www.strava.com/activities/21401958509",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -18098,6 +18107,17 @@
           "moving_time": 22809.0
         }
       },
+      "NordicSki": {
+        "2026-12-19": {
+          "activity_ids": [
+            "21401958509"
+          ],
+          "count": 1,
+          "distance": 5979.5,
+          "elevation_gain": 82.0,
+          "moving_time": 3534.0
+        }
+      },
       "Ride": {
         "2026-01-01": {
           "activity_ids": [
@@ -19249,7 +19269,7 @@
       }
     }
   },
-  "generated_at": "2026-12-18T19:28:59.737331+00:00",
+  "generated_at": "2026-12-19T18:59:59.796949+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/7942940",
   "repo": "cubuz/strava",
@@ -19283,6 +19303,10 @@
     "Kayaking": {
       "accent": "#00f5d4",
       "label": "Kayaking"
+    },
+    "NordicSki": {
+      "accent": "#72efdd",
+      "label": "Nordic Ski"
     },
     "Ride": {
       "accent": "#05ffa1",
@@ -19333,6 +19357,7 @@
     "GravelRide",
     "Hike",
     "Kayaking",
+    "NordicSki",
     "Ride",
     "Rowing",
     "Run",

@@ -14285,5 +14285,18 @@
     "start_date_local": "2026-12-16T21:12:36Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-19",
+    "distance": 5979.5,
+    "elevation_gain": 82.0,
+    "id": "21401958509",
+    "moving_time": 3534.0,
+    "name": "straszne gowno dop\u00f3ki tego nie ogarne",
+    "raw_activity_type": "NordicSki",
+    "raw_type": "NordicSki",
+    "start_date_local": "2026-12-19T16:05:08Z",
+    "type": "NordicSki",
+    "year": 2026
   }
 ]

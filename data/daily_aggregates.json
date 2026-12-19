@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T19:28:59.692281+00:00",
+  "generated_at": "2026-12-19T18:59:59.775432+00:00",
   "years": {
     "2010": {
       "Ride": {
@@ -8204,6 +8204,17 @@
           "distance": 19264.3,
           "elevation_gain": 1484.5,
           "moving_time": 22809.0
+        }
+      },
+      "NordicSki": {
+        "2026-12-19": {
+          "activity_ids": [
+            "21401958509"
+          ],
+          "count": 1,
+          "distance": 5979.5,
+          "elevation_gain": 82.0,
+          "moving_time": 3534.0
         }
       },
       "Ride": {
