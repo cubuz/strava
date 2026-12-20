@@ -14298,5 +14298,18 @@
     "start_date_local": "2026-12-19T16:05:08Z",
     "type": "NordicSki",
     "year": 2026
+  },
+  {
+    "date": "2026-12-20",
+    "distance": 14492.3,
+    "elevation_gain": 224.0,
+    "id": "21411669348",
+    "moving_time": 7719.0,
+    "name": "gleba 1, fun 3/10 dalej probuje zrozumiec",
+    "raw_activity_type": "NordicSki",
+    "raw_type": "NordicSki",
+    "start_date_local": "2026-12-20T10:06:16Z",
+    "type": "NordicSki",
+    "year": 2026
   }
 ]
