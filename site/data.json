@@ -9908,6 +9908,15 @@
       "type": "NordicSki",
       "url": "https://www.strava.com/activities/21411669348",
       "year": 2026
+    },
+    {
+      "date": "2026-12-21",
+      "hour": 10,
+      "name": "new skill unlocked",
+      "subtype": "NordicSki",
+      "type": "NordicSki",
+      "url": "https://www.strava.com/activities/21420938214",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -18134,6 +18143,15 @@
           "distance": 14492.3,
           "elevation_gain": 224.0,
           "moving_time": 7719.0
+        },
+        "2026-12-21": {
+          "activity_ids": [
+            "21420938214"
+          ],
+          "count": 1,
+          "distance": 16029.4,
+          "elevation_gain": 273.0,
+          "moving_time": 9122.0
         }
       },
       "Ride": {
@@ -19287,7 +19305,7 @@
       }
     }
   },
-  "generated_at": "2026-12-20T19:01:40.774507+00:00",
+  "generated_at": "2026-12-21T22:22:44.420433+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/7942940",
   "repo": "cubuz/strava",
