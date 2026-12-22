@@ -14324,5 +14324,31 @@
     "start_date_local": "2026-12-21T10:50:18Z",
     "type": "NordicSki",
     "year": 2026
+  },
+  {
+    "date": "2026-12-22",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21431140346",
+    "moving_time": 3934.0,
+    "name": "Poranny trening si\u0142owy w Jakuszycach",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-22T08:21:23Z",
+    "type": "WeightTraining",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-22",
+    "distance": 6572.4,
+    "elevation_gain": 297.0,
+    "id": "21431141684",
+    "moving_time": 5775.0,
+    "name": "wielki kamien w porze lanczu",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-22T11:19:56Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]
