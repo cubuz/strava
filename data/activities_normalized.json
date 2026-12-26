@@ -14376,5 +14376,18 @@
     "start_date_local": "2026-12-25T13:39:14Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-26",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21476835504",
+    "moving_time": 6007.0,
+    "name": "Popo\u0142udniowy trening si\u0142owy",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-26T17:23:08Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
