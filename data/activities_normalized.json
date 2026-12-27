@@ -14389,5 +14389,18 @@
     "start_date_local": "2026-12-26T17:23:08Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-27",
+    "distance": 53668.6,
+    "elevation_gain": 111.0,
+    "id": "21487311097",
+    "moving_time": 9037.0,
+    "name": "pogodzeni",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-27T13:58:24Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]
