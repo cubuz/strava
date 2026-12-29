@@ -14402,5 +14402,31 @@
     "start_date_local": "2026-12-27T13:58:24Z",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-12-28",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21497286805",
+    "moving_time": 3872.0,
+    "name": "Popo\u0142udniowy trening si\u0142owy",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-28T14:06:18Z",
+    "type": "WeightTraining",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-28",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21501306738",
+    "moving_time": 4425.0,
+    "name": "crossfit",
+    "raw_activity_type": "Workout",
+    "raw_type": "Workout",
+    "start_date_local": "2026-12-28T19:54:05Z",
+    "type": "Workout",
+    "year": 2026
   }
 ]
