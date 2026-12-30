@@ -14428,5 +14428,18 @@
     "start_date_local": "2026-12-28T19:54:05Z",
     "type": "Workout",
     "year": 2026
+  },
+  {
+    "date": "2026-12-30",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21520692324",
+    "moving_time": 4896.0,
+    "name": "Trening si\u0142owy w porze lunchu ale naczczo",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-30T11:20:31Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
